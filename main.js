@@ -1,4 +1,5 @@
 (() => {
+  document.querySelectorAll('[data-loop]').forEach((t) => { t.insertAdjacentHTML('beforeend', t.innerHTML); [...t.children].slice(t.children.length / 2).forEach((c) => c.setAttribute('aria-hidden', 'true')); });
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
