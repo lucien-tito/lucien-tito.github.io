@@ -446,3 +446,5 @@ h1 em{margin-left:-.08em}
 .dsi-strip{grid-template-columns:repeat(4,1fr)}
 .dsi-strip .g{height:320px}
 @media (max-width:980px){.dsi-strip{grid-template-columns:1fr 1fr}.dsi-strip .g:first-child{grid-column:auto}}
+h1 em{margin-left:-.34em}
+@media (max-width:720px){h1 em{margin-left:0}}
