@@ -3,234 +3,379 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lucien TITO — Data Scientist &amp; développeur IA</title>
-<meta name="description" content="Lucien TITO, Data Scientist et développeur IA au Bénin. Langues africaines, formation, cofondateur de l'Académie des Mathématiques Appliquées (AMA).">
-<meta property="og:title" content="Lucien TITO — Data Scientist & développeur IA">
+<title>Lucien TITO — Data Scientist &amp; formateur IA</title>
+<meta name="description" content="Lucien TITO, Data Scientist et formateur IA au Bénin. Langues africaines, formation des professionnels, cofondateur de l'Académie des Mathématiques Appliquées (AMA).">
+<meta property="og:title" content="Lucien TITO — Data Scientist & formateur IA">
 <meta property="og:description" content="Langues africaines · Formation · Cofondateur de l'AMA">
 <meta property="og:image" content="https://lucien-tito.github.io/og.jpg">
 <meta property="og:url" content="https://lucien-tito.github.io/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d0e11">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<nav class="top">
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="top" id="top">
   <div class="wrap row">
-    <a class="brand" href="#">L. TITO</a>
+    <a class="brand" href="#accueil"><span class="dot"></span>L. TITO</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
     <div class="links">
       <a href="#travaux">Travaux</a>
-      <a href="#enseignement">Interventions</a>
+      <a href="#interventions">Interventions</a>
+      <a href="#images">En images</a>
       <a href="#ama">AMA</a>
       <a href="#distinctions">Distinctions</a>
-      <a href="#presse">Presse</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" class="pill">Contact</a>
     </div>
   </div>
 </nav>
 
-<header class="wrap hero">
-  <div class="hero-text">
-    <p class="kicker">Abomey-Calavi, Bénin</p>
-    <h1>Lucien TITO</h1>
-    <p class="role">Data Scientist &amp; développeur IA</p>
-    <p class="axes">Langues africaines <span>·</span> Formation <span>·</span> Cofondateur de l'AMA</p>
-    <p class="abstract">
-      Je conçois des systèmes d'apprentissage automatique pour des usages concrets en Afrique de l'Ouest :
-      traduction et voix en langues africaines chez Bivariant, orientation scolaire, santé, foncier.
-      Je forme aussi des professionnels et des apprenants à l'IA, et j'ai cofondé en 2025
-      l'Académie des Mathématiques Appliquées, qui forme des profils data et IA venus de toute l'Afrique francophone.
-    </p>
-    <div class="cta">
-      <a class="btn" href="mailto:titovlucien@gmail.com">Me contacter</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/lucientito/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/mrcryptsie" target="_blank" rel="noopener">GitHub</a>
+<!-- ============ HERO ============ -->
+<header class="hero" id="accueil">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="orb o1" aria-hidden="true"></div>
+  <div class="orb o2" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker reveal">Abomey-Calavi, Bénin <span class="live"><i></i> disponible pour interventions</span></p>
+      <h1 class="split">Lucien <em>TITO</em></h1>
+      <p class="role reveal">
+        <span class="rotor" aria-label="Data Scientist, formateur IA, cofondateur de l'AMA">
+          <span>Data Scientist</span>
+          <span>Formateur en IA</span>
+          <span>Cofondateur de l'AMA</span>
+          <span>Développeur IA</span>
+        </span>
+      </p>
+      <p class="abstract reveal">
+        Je conçois des systèmes d'apprentissage automatique pour des usages concrets en Afrique de l'Ouest :
+        traduction et voix en langues africaines chez Bivariant, orientation scolaire, santé, foncier.
+        Je forme des dirigeants, des professionnels et des apprenants à l'IA, et j'ai cofondé en 2025
+        l'Académie des Mathématiques Appliquées, qui forme des profils data et IA venus de toute l'Afrique francophone.
+      </p>
+      <div class="cta reveal">
+        <a class="btn" href="mailto:titovlucien@gmail.com">Me contacter <span>→</span></a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/lucientito/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/mrcryptsie" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
+    <figure class="hero-fig">
+      <div class="frame" data-parallax="0.06">
+        <img src="img/portrait.webp" alt="Portrait de Lucien TITO" width="880" height="1100">
+      </div>
+      <div class="badge b1"><b>1<sup>er</sup></b><span>prix · Hackathon IA 2025</span></div>
+      <div class="badge b2"><b>18</b><span>langues africaines · Griot-MT</span></div>
+      <figcaption><span>Fig. 1</span> Lucien TITO, 2026.</figcaption>
+    </figure>
   </div>
-  <figure class="hero-fig">
-    <img src="portrait.webp" alt="Portrait de Lucien TITO" width="880" height="1100">
-    <figcaption><span>Fig. 1</span> Lucien TITO, 2026.</figcaption>
-  </figure>
+  <a class="scroll-cue" href="#chiffres" aria-label="Descendre"><span></span></a>
 </header>
 
-<section class="wrap facts" aria-label="Repères">
-  <div class="fact"><b>1<sup>er</sup> prix</b><span>Hackathon IA 2025 « Le foncier intelligent », ASIN</span></div>
-  <div class="fact"><b>1<sup>er</sup> prix</b><span>Hackathon « Code Rouge : Opération Génie Créatif », Celtiis, 2024</span></div>
-  <div class="fact"><b>2<sup>e</sup> prix</b><span>DSI Awards 2025, Club DSI Bénin</span></div>
-  <div class="fact"><b>18</b><span>langues africaines couvertes par Griot-MT (Bivariant)</span></div>
+<!-- ============ MARQUEE PHOTOS ============ -->
+<section class="marquee" aria-label="Moments choisis">
+  <div class="track">
+    <img src="img/forcen-2.webp" alt="" loading="lazy"><img src="img/cpa-2.webp" alt="" loading="lazy"><img src="img/ama-demoday-2026.webp" alt="" loading="lazy"><img src="img/village-tente.webp" alt="" loading="lazy"><img src="img/imsp-1.webp" alt="" loading="lazy"><img src="img/forcen-salle.webp" alt="" loading="lazy"><img src="img/hackathon-ia-2025.webp" alt="" loading="lazy"><img src="img/dsi-rire.webp" alt="" loading="lazy"><img src="img/ubdays-equipe.webp" alt="" loading="lazy">
+    <img src="img/forcen-2.webp" alt="" loading="lazy"><img src="img/cpa-2.webp" alt="" loading="lazy"><img src="img/ama-demoday-2026.webp" alt="" loading="lazy"><img src="img/village-tente.webp" alt="" loading="lazy"><img src="img/imsp-1.webp" alt="" loading="lazy"><img src="img/forcen-salle.webp" alt="" loading="lazy"><img src="img/hackathon-ia-2025.webp" alt="" loading="lazy"><img src="img/dsi-rire.webp" alt="" loading="lazy"><img src="img/ubdays-equipe.webp" alt="" loading="lazy">
+  </div>
 </section>
 
-<main class="wrap">
+<!-- ============ CHIFFRES ============ -->
+<section class="wrap facts" id="chiffres" aria-label="Repères">
+  <div class="fact reveal"><b><span class="count" data-to="1">1</span><sup>er</sup> prix</b><span>Hackathon IA 2025 « Le foncier intelligent », ASIN</span></div>
+  <div class="fact reveal"><b><span class="count" data-to="1">1</span><sup>er</sup> prix</b><span>Hackathon « Code Rouge : Opération Génie Créatif », Celtiis, 2024</span></div>
+  <div class="fact reveal"><b><span class="count" data-to="2">2</span><sup>e</sup> prix</b><span>DSI Awards 2025, Club DSI Bénin</span></div>
+  <div class="fact reveal"><b><span class="count" data-to="18">18</span></b><span>langues africaines couvertes par Griot-MT (Bivariant)</span></div>
+</section>
 
-<section id="travaux" class="sec">
-  <h2><span class="num">01</span> Travaux et projets</h2>
-  <p class="lead">Des modèles et des plateformes construits pour des problèmes précis, avec le code publié quand c'est possible.</p>
+<main>
+
+<!-- ============ TRAVAUX ============ -->
+<section id="travaux" class="sec wrap">
+  <header class="sec-head reveal">
+    <span class="num">01</span>
+    <h2>Travaux et projets</h2>
+    <p class="lead">Des modèles et des plateformes construits pour des problèmes précis, avec le code publié quand c'est possible.</p>
+  </header>
 
   <div class="cards">
-    <article class="card">
+    <article class="card reveal tilt feature">
       <p class="meta">Bivariant</p>
       <h3>Griot : IA pour les langues africaines</h3>
       <p>Développeur Machine Learning au sein de l'équipe Griot. Le modèle de traduction Griot-MT traduit entre 18 langues africaines et le français, dans les deux sens (36 directions), dont le fon, le baatonou, le wolof et le swahili.</p>
+      <div class="langs" aria-hidden="true"><span>fon</span><span>baatonou</span><span>wolof</span><span>swahili</span><span>yoruba</span><span>+13</span></div>
       <p class="links"><a href="https://huggingface.co/bivariant/griot-mt" target="_blank" rel="noopener">Modèle sur Hugging Face ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal tilt">
       <p class="meta">Hackathon IA 2025 · 1er prix</p>
       <h3>Automatisation du foncier</h3>
       <p>Plateforme de l'équipe UDI-Africa : un chatbot et l'extraction automatique des données d'un lever topographique, pour ramener un délai de traitement de 15 à 30 jours à quelques secondes.</p>
       <p class="links"><a href="https://github.com/mrcryptsie/il-mi" target="_blank" rel="noopener">Code ↗</a> <a href="https://github.com/mrcryptsie/translate-api-ilemi" target="_blank" rel="noopener">API de traduction ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal tilt">
       <p class="meta">Mémoire de licence · DSI Awards 2025</p>
       <h3>Orienty</h3>
       <p>Système de recommandation de filières pour les bacheliers béninois. Projet soutenu en licence d'IA en septembre 2025 et distingué le lendemain aux DSI Awards 2025.</p>
       <p class="links"><a href="https://github.com/mrcryptsie/myorienty" target="_blank" rel="noopener">Code ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal tilt">
       <p class="meta">Santé · 2024-2025</p>
       <h3>NephroPredict et Dermato</h3>
       <p>Prédiction du stade de la maladie rénale chronique à partir de données cliniques, et segmentation d'images dermatoscopiques par U-Net.</p>
       <p class="links"><a href="https://github.com/mrcryptsie/nephropredict" target="_blank" rel="noopener">NephroPredict ↗</a> <a href="https://github.com/mrcryptsie/dermato" target="_blank" rel="noopener">Dermato ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal tilt">
       <p class="meta">NLP · MLOps</p>
       <h3>Assistants et mise en production</h3>
       <p>Assistant de questions-réponses construit avec Chainlit et Hugging Face, et pipeline de mise en production d'un modèle de Machine Learning.</p>
       <p class="links"><a href="https://github.com/mrcryptsie/tpnlpgroup10" target="_blank" rel="noopener">Assistant NLP ↗</a> <a href="https://github.com/mrcryptsie/mlops1" target="_blank" rel="noopener">MLOps ↗</a></p>
     </article>
-    <article class="card">
+    <article class="card reveal tilt">
       <p class="meta">Unity of Digital Innovation</p>
       <h3>Woflix, devenu FaYoo</h3>
-      <p>Plateforme de diffusion de créations audiovisuelles africaines, premier prix du hackathon « Code Rouge : Opération Génie Créatif » de Celtiis en décembre 2024 et présentée à la Mission économique de la Francophonie en juin 2025.</p>
+      <p>Plateforme de diffusion de créations audiovisuelles africaines, premier prix du hackathon « Code Rouge : Opération Génie Créatif » de Celtiis en décembre 2024, présentée à la Mission économique de la Francophonie en juin 2025.</p>
       <p class="links"><a href="https://cdnc.heyzine.com/flip-book/pdf/0d9cf4880de60b41c4c7ae62e2affa490d0ae793.pdf" target="_blank" rel="noopener">Annuaire de la mission ↗</a></p>
     </article>
   </div>
-
 </section>
 
-<section id="enseignement" class="sec">
-  <h2><span class="num">02</span> Interventions et enseignement</h2>
-  <p class="lead">Masterclasses pour dirigeants et professionnels, formations sectorielles, cours et jurys.</p>
+<!-- ============ INTERVENTIONS ============ -->
+<section id="interventions" class="sec dark">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">02</span>
+      <h2>Interventions et formation</h2>
+      <p class="lead">Masterclasses pour dirigeants, formations en entreprise, cours, jurys et événements tech.</p>
+    </header>
 
-  <div class="figs two">
-    <figure>
-      <img src="cpa-2026.webp" alt="Lucien TITO pendant son intervention à la Conférence professionnelle annuelle" loading="lazy" width="1400" height="933">
-      <figcaption><span>Fig. 2</span> Conférence professionnelle annuelle de MS Bénin, Cotonou, 12 décembre 2026.</figcaption>
-    </figure>
-    <figure>
-      <img src="forcen-2026.webp" alt="Masterclass AI for Leaders, FORCE-N Bénin" loading="lazy" width="1400" height="934">
-      <figcaption><span>Fig. 3</span> Masterclass « AI for Leaders », FORCE-N Bénin, décembre 2026.</figcaption>
-    </figure>
-  </div>
+    <div class="stories">
+      <article class="story reveal">
+        <div class="story-media">
+          <img src="img/forcen-2.webp" alt="Lucien TITO pendant la masterclass AI for Leaders de FORCE-N" loading="lazy" width="1211" height="813">
+        </div>
+        <div class="story-body">
+          <p class="meta">Décembre 2026 · FORCE-N Bénin</p>
+          <h3>Masterclass « AI for Leaders »</h3>
+          <p>Session pour dirigeants d'entreprise, avec l'ADPME et l'ANPE : des cas d'usage concrets de l'IA pour piloter, analyser et décider.</p>
+          <p class="links"><a href="https://www.facebook.com/share/p/1CYjwUW7D4/" target="_blank" rel="noopener">Publication FORCE-N ↗</a></p>
+        </div>
+      </article>
 
-  <table class="log">
-    <thead><tr><th>Date</th><th>Intervention</th><th>Source</th></tr></thead>
-    <tbody>
-      <tr><td>12 déc. 2026</td><td><b>Masterclass « Adaptabilité &amp; intelligence artificielle au travail »</b><br>Conférence professionnelle annuelle, MS Bénin, Cotonou</td><td><a href="https://lesnouvellesdeluemoa.com/2026/12/15/conference-professionnelle-annuelle-2026-a-cotonou-axelle-akpo-epouse-touade-mobilise-les-professionnels-autour-de-la-performance-et-des-nouveaux-defis-du-monde-du-travail/" target="_blank" rel="noopener">Article</a> · <a href="https://lnkd.in/p/eK96bwcV" target="_blank" rel="noopener">MS Bénin</a></td></tr>
-      <tr><td>Déc. 2026</td><td><b>Masterclass « AI for Leaders »</b><br>FORCE-N Bénin, avec l'ADPME et l'ANPE, pour dirigeants d'entreprise</td><td><a href="https://www.facebook.com/share/p/1CYjwUW7D4/" target="_blank" rel="noopener">FORCE-N</a></td></tr>
-      <tr><td>Nov. 2026</td><td><b>Webinaire « Les coulisses de la sélection »</b><br>Présentation de l'AMA et de son processus de sélection</td><td><a href="https://lnkd.in/p/exGx2v2B" target="_blank" rel="noopener">AMA</a></td></tr>
-      <tr><td>Nov. 2026</td><td><b>Village de l'Innovation 2026</b><br>Avec l'équipe Bivariant</td><td>—</td></tr>
-      <tr><td>Oct.-nov. 2026</td><td><b>Cours « Machine Learning : Généralités »</b><br>PIIA, cohorte 2, Académie des Mathématiques Appliquées</td><td><a href="https://lnkd.in/p/eRfx6w-G" target="_blank" rel="noopener">Témoignage</a> · <a href="https://lnkd.in/p/eFaggTg8" target="_blank" rel="noopener">Témoignage</a></td></tr>
-      <tr><td>Sept. 2026</td><td><b>Formation IA et digitalisation pour les acteurs du tourisme</b><br>AITEC World, Journée mondiale du tourisme, Cotonou</td><td><a href="https://matinlibre.com/2026/09/28/journee-mondiale-du-tourisme-2026-aitec-world-outille-les-acteurs-du-tourisme-du-benin-a-lutilisation-de-lia/" target="_blank" rel="noopener">Matin Libre</a> · <a href="https://africa3i.bj/tourisme-aitec-world-mise-sur-lia-pour-renforcer-la-competitivite-des-acteurs/" target="_blank" rel="noopener">Africa3i</a></td></tr>
-      <tr><td>Sept. 2026</td><td><b>IndabaX Bénin 2026</b><br>Avec l'équipe Bivariant</td><td><a href="https://lnkd.in/p/eYrD56g9" target="_blank" rel="noopener">Bivariant</a></td></tr>
-      <tr><td>Juil. 2026</td><td><b>Cours « Les métiers du Machine Learning »</b><br>PIIA, cohorte 2</td><td><a href="https://lnkd.in/p/eEZXGWs2" target="_blank" rel="noopener">Témoignage</a></td></tr>
-      <tr><td>2026</td><td><b>Coach du Mois de l'Entrepreneuriat au Bénin</b><br>ADPME</td><td><a href="https://meb.adpme.bj/fr/coaching/coachs/lucien-tito" target="_blank" rel="noopener">ADPME</a></td></tr>
-      <tr><td>Mars 2026</td><td><b>Membre du jury, HackByIFRI</b><br>Institut de Formation et de Recherche en Informatique</td><td><a href="https://lnkd.in/p/eG6TCudh" target="_blank" rel="noopener">Témoignage</a></td></tr>
-    </tbody>
-  </table>
-</section>
+      <article class="story rev reveal">
+        <div class="story-media">
+          <img src="img/cpa-2.webp" alt="Lucien TITO pendant son intervention à la Conférence professionnelle annuelle de MS Bénin" loading="lazy" width="1211" height="815">
+        </div>
+        <div class="story-body">
+          <p class="meta">12 décembre 2026 · MS Bénin, Cotonou</p>
+          <h3>Masterclass « Adaptabilité &amp; intelligence artificielle au travail »</h3>
+          <p>Conférence professionnelle annuelle 2026 : comment l'IA change les métiers, et comment s'y préparer dès maintenant.</p>
+          <p class="links"><a href="https://lesnouvellesdeluemoa.com/2026/12/15/conference-professionnelle-annuelle-2026-a-cotonou-axelle-akpo-epouse-touade-mobilise-les-professionnels-autour-de-la-performance-et-des-nouveaux-defis-du-monde-du-travail/" target="_blank" rel="noopener">Article ↗</a> <a href="https://lnkd.in/p/eK96bwcV" target="_blank" rel="noopener">MS Bénin ↗</a></p>
+        </div>
+      </article>
 
-<section id="ama" class="sec">
-  <h2><span class="num">03</span> Académie des Mathématiques Appliquées</h2>
-  <div class="split">
-    <div>
-      <p class="lead">Cofondée en juillet 2025 avec Charbel ASSOGBA, l'AMA forme en ligne des profils data et IA, des mathématiques à la mise en production.</p>
-      <ul class="plain">
-        <li><b>PIIA</b>, Programme d'Introduction à l'Intelligence Artificielle. La cohorte 1 s'est achevée par un Demo Day le 14 février 2026, chez Simplon Bénin.</li>
-        <li><b>PSDS</b>, spécialisations de 18 mois en MLOps, Computer Vision et NLP, ouvertes en 2026.</li>
-      </ul>
-      <p class="links"><a href="https://academiedesmathsappliquees.com/" target="_blank" rel="noopener">academiedesmathsappliquees.com ↗</a></p>
+      <article class="story text-only reveal">
+        <div class="story-media pattern" aria-hidden="true">
+          <div class="pat-inner">
+            <span class="pat-k">Formation en ligne</span>
+            <span class="pat-t">IA &amp; transformation des pratiques professionnelles</span>
+            <span class="pat-d">2 h · plus de 30 participants</span>
+          </div>
+        </div>
+        <div class="story-body">
+          <p class="meta">23 décembre 2026 · TechnoServe</p>
+          <h3>« Intelligence artificielle et transformation des pratiques professionnelles »</h3>
+          <p>Formation interne en ligne pour le personnel de TechnoServe : optimiser la productivité, l'analyse et la prise de décision avec l'IA générative et les outils intelligents, de l'IA en général jusqu'aux agents.</p>
+          <p class="links"><span class="tag">Formation interne · non publiée</span></p>
+        </div>
+      </article>
     </div>
-    <figure>
-      <img src="ama-demoday-2026.webp" alt="Lucien TITO lors du Demo Day de l'AMA" loading="lazy" width="1400" height="933">
-      <figcaption><span>Fig. 4</span> Demo Day de la cohorte 1 de l'AMA, Simplon Bénin, 14 février 2026.</figcaption>
-    </figure>
-  </div>
 
-  <div class="quotes">
-    <blockquote>
-      <p>« Mention spéciale à Vigninnou Lucien TITO, initiateur de l'AMA, pour cette vision forte. »</p>
-      <cite>Bénédite LOVI, membre du jury du Demo Day · <a href="https://lnkd.in/p/eKztkYtE" target="_blank" rel="noopener">source</a></cite>
-    </blockquote>
-    <blockquote>
-      <p>« Une initiative d'exception portée par Vigninnou Lucien TITO. »</p>
-      <cite>Ghislain AFFOUDA, partenaire de la clôture du PIIA · <a href="https://lnkd.in/p/etTjzW9h" target="_blank" rel="noopener">source</a></cite>
-    </blockquote>
-  </div>
-</section>
-
-<section id="distinctions" class="sec">
-  <h2><span class="num">04</span> Distinctions</h2>
-  <table class="log">
-    <thead><tr><th>Date</th><th>Distinction</th><th>Source</th></tr></thead>
-    <tbody>
-      <tr><td>29 sept. 2025</td><td><b>2<sup>e</sup> prix, DSI Awards 2025</b>, catégorie Éducation numérique<br>Club DSI Bénin · projet Orienty, le plus jeune distingué de l'édition</td><td><a href="https://lnkd.in/p/eQNU5SvR" target="_blank" rel="noopener">Club DSI Bénin</a> · <a href="https://lnkd.in/p/eyyPKKSc" target="_blank" rel="noopener">Publication</a></td></tr>
-      <tr><td>26 sept. 2025</td><td><b>1<sup>er</sup> prix, Hackathon IA 2025 « Le foncier intelligent »</b><br>ASIN, avec LuxDev et l'ANDF · équipe UDI-Africa</td><td><a href="https://www.banouto.bj/sciences-tech/article/20251001-hackathon-ia-2025-au-benin-udi-africa-triomphe-avec-une-plateforme-d-automatisation-du-foncier" target="_blank" rel="noopener">Banouto</a> · <a href="https://asin.bj/article/52/hackathon-2025-liste-equipes-selectionnees/" target="_blank" rel="noopener">ASIN</a> · <a href="https://www.flickr.com/photos/numeriquebenin/albums/72177720329350686" target="_blank" rel="noopener">Photos</a></td></tr>
-      <tr><td>Déc. 2024</td><td><b>1<sup>er</sup> prix, Hackathon « Code Rouge : Opération Génie Créatif »</b><br>Celtiis Bénin · projet Woflix, devenu FaYoo · plus de 500 candidats</td><td><a href="https://fr.scribd.com/document/945984193/Journal-la-Gazette-de-Informatique-version-corrigee-Directeur-pdf" target="_blank" rel="noopener">Gazette IFRI</a> · <a href="https://lanation.bj/societe/journee-mondiale-des-telecoms-celtiis-propulse-legalite-des-genres-par-linnovation-concrete/" target="_blank" rel="noopener">La Nation</a></td></tr>
-    </tbody>
-  </table>
-  <div class="figs two" style="margin-top:32px">
-    <figure>
-      <img src="hackathon-ia-2025.webp" alt="Remise du chèque de 1er prix à l'équipe UDI-Africa, Hackathon IA 2025" loading="lazy" width="1024" height="576">
-      <figcaption><span>Fig. 5</span> Hackathon IA 2025 : l'équipe UDI-Africa reçoit le 1<sup>er</sup> prix, Cotonou, 26 septembre 2025. Photo Bénin Numérique.</figcaption>
-    </figure>
-    <figure>
-      <img src="dsi-awards-2025.webp" alt="Remise du trophée des DSI Awards 2025 à Lucien TITO" loading="lazy" width="1400" height="1181" style="object-position:50% 20%">
-      <figcaption><span>Fig. 6</span> DSI Awards 2025 : remise du 2<sup>e</sup> prix, catégorie Éducation numérique. Photo Perfect Pictures.</figcaption>
-    </figure>
+    <h3 class="sub reveal">Toutes les interventions</h3>
+    <ol class="timeline">
+      <li class="reveal"><time>23 déc. 2026</time><div><b>Formation « IA et transformation des pratiques professionnelles »</b><span>TechnoServe, formation interne en ligne pour le personnel</span></div><em>Interne</em></li>
+      <li class="reveal"><time>12 déc. 2026</time><div><b>Masterclass « Adaptabilité &amp; intelligence artificielle au travail »</b><span>Conférence professionnelle annuelle, MS Bénin, Cotonou</span></div><em><a href="https://lesnouvellesdeluemoa.com/2026/12/15/conference-professionnelle-annuelle-2026-a-cotonou-axelle-akpo-epouse-touade-mobilise-les-professionnels-autour-de-la-performance-et-des-nouveaux-defis-du-monde-du-travail/" target="_blank" rel="noopener">Article</a> · <a href="https://lnkd.in/p/eK96bwcV" target="_blank" rel="noopener">MS Bénin</a></em></li>
+      <li class="reveal"><time>Déc. 2026</time><div><b>Masterclass « AI for Leaders »</b><span>FORCE-N Bénin, avec l'ADPME et l'ANPE, pour dirigeants d'entreprise</span></div><em><a href="https://www.facebook.com/share/p/1CYjwUW7D4/" target="_blank" rel="noopener">FORCE-N</a></em></li>
+      <li class="reveal"><time>Nov. 2026</time><div><b>Webinaire « Les coulisses de la sélection »</b><span>Présentation de l'AMA et de son processus de sélection</span></div><em><a href="https://lnkd.in/p/exGx2v2B" target="_blank" rel="noopener">AMA</a></em></li>
+      <li class="reveal"><time>19 nov. 2026</time><div><b>Village de l'Innovation 2026</b><span>Avec l'équipe Bivariant</span></div><em>—</em></li>
+      <li class="reveal"><time>Oct.-nov. 2026</time><div><b>Cours « Machine Learning : Généralités »</b><span>PIIA, cohorte 2, Académie des Mathématiques Appliquées</span></div><em><a href="https://lnkd.in/p/eRfx6w-G" target="_blank" rel="noopener">Témoignage</a> · <a href="https://lnkd.in/p/eFaggTg8" target="_blank" rel="noopener">Témoignage</a></em></li>
+      <li class="reveal"><time>Sept. 2026</time><div><b>Formation IA et digitalisation pour les acteurs du tourisme</b><span>AITEC World, Journée mondiale du tourisme, Cotonou</span></div><em><a href="https://matinlibre.com/2026/09/28/journee-mondiale-du-tourisme-2026-aitec-world-outille-les-acteurs-du-tourisme-du-benin-a-lutilisation-de-lia/" target="_blank" rel="noopener">Matin Libre</a> · <a href="https://africa3i.bj/tourisme-aitec-world-mise-sur-lia-pour-renforcer-la-competitivite-des-acteurs/" target="_blank" rel="noopener">Africa3i</a></em></li>
+      <li class="reveal"><time>Sept. 2026</time><div><b>IndabaX Bénin 2026</b><span>Avec l'équipe Bivariant</span></div><em><a href="https://lnkd.in/p/eYrD56g9" target="_blank" rel="noopener">Bivariant</a></em></li>
+      <li class="reveal"><time>Juil. 2026</time><div><b>Cours « Les métiers du Machine Learning »</b><span>PIIA, cohorte 2</span></div><em><a href="https://lnkd.in/p/eEZXGWs2" target="_blank" rel="noopener">Témoignage</a></em></li>
+      <li class="reveal"><time>2026</time><div><b>Coach du Mois de l'Entrepreneuriat au Bénin</b><span>ADPME</span></div><em><a href="https://meb.adpme.bj/fr/coaching/coachs/lucien-tito" target="_blank" rel="noopener">ADPME</a></em></li>
+      <li class="reveal"><time>Mars 2026</time><div><b>Membre du jury, HackByIFRI</b><span>Institut de Formation et de Recherche en Informatique</span></div><em><a href="https://lnkd.in/p/eG6TCudh" target="_blank" rel="noopener">Témoignage</a></em></li>
+      <li class="reveal"><time>3 mai 2025</time><div><b>UBDays 2025 « L'innovation par et pour les étudiants »</b><span>Unity of Digital Innovation (UDI Africa), laboratoire LRSIA, IFRI-UAC</span></div><em>—</em></li>
+    </ol>
   </div>
 </section>
 
-<section id="parcours" class="sec">
-  <h2><span class="num">05</span> Formation</h2>
-  <table class="log">
-    <tbody>
-      <tr><td>2022-2025</td><td><b>Licence (BSc) en Intelligence Artificielle</b><br>Institut de Formation et de Recherche en Informatique (IFRI), Université d'Abomey-Calavi</td><td></td></tr>
-      <tr><td>—</td><td><b>Certificats en data science et en IA</b><br>Dont WorldQuant University</td><td></td></tr>
-    </tbody>
-  </table>
+<!-- ============ EN IMAGES ============ -->
+<section id="images" class="sec wrap">
+  <header class="sec-head reveal">
+    <span class="num">03</span>
+    <h2>En images</h2>
+    <p class="lead">Sur scène, en salle et sur le terrain. Cliquez sur une photo pour l'agrandir.</p>
+  </header>
+
+  <div class="filters reveal" role="tablist" aria-label="Filtrer les photos">
+    <button class="on" data-f="tout">Tout</button>
+    <button data-f="scene">Sur scène</button>
+    <button data-f="ama">AMA</button>
+    <button data-f="tech">Tech &amp; événements</button>
+  </div>
+
+  <div class="gallery">
+    <figure class="g w2 reveal" data-cat="scene"><img src="img/forcen-2026.webp" alt="Masterclass AI for Leaders, FORCE-N Bénin" loading="lazy"><figcaption>Masterclass « AI for Leaders », FORCE-N Bénin, décembre 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="scene"><img src="img/forcen-3.webp" alt="Présentation devant l'écran, FORCE-N" loading="lazy"><figcaption>FORCE-N Bénin, avec l'ADPME, décembre 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="scene"><img src="img/forcen-salle.webp" alt="Dirigeants d'entreprise dans la salle, FORCE-N" loading="lazy"><figcaption>Les dirigeants d'entreprise dans la salle, FORCE-N</figcaption></figure>
+    <figure class="g reveal" data-cat="scene"><img src="img/cpa-2026.webp" alt="Conférence professionnelle annuelle de MS Bénin" loading="lazy"><figcaption>Conférence professionnelle annuelle, MS Bénin, 12 décembre 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="scene"><img src="img/cpa-salle.webp" alt="Le public de la Conférence professionnelle annuelle" loading="lazy"><figcaption>Le public de la CPA 2026, Cotonou</figcaption></figure>
+    <figure class="g w2 reveal" data-cat="ama"><img src="img/ama-demoday-2026.webp" alt="Demo Day de la cohorte 1 de l'AMA" loading="lazy"><figcaption>Demo Day de la cohorte 1 de l'AMA, Simplon Bénin, 14 février 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="ama"><img src="img/ama-jury.webp" alt="Jury du Demo Day de l'AMA" loading="lazy"><figcaption>Le jury du Demo Day, février 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="ama"><img src="img/imsp-1.webp" alt="Intervention de l'AMA à l'IMSP de Dangbo" loading="lazy"><figcaption>L'AMA à l'IMSP, Dangbo, 19 novembre 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="ama"><img src="img/imsp-3.webp" alt="Échanges avec les étudiants, IMSP" loading="lazy"><figcaption>Échanges avec les étudiants, IMSP</figcaption></figure>
+    <figure class="g reveal" data-cat="ama"><img src="img/ama-communaute.webp" alt="Apprenants de l'AMA en atelier" loading="lazy"><figcaption>Apprenants de l'AMA en atelier</figcaption></figure>
+    <figure class="g w2 reveal" data-cat="tech"><img src="img/village-tente.webp" alt="Village de l'Innovation 2026" loading="lazy"><figcaption>Village de l'Innovation 2026, avec l'équipe Bivariant</figcaption></figure>
+    <figure class="g reveal" data-cat="tech"><img src="img/village-site.webp" alt="Site du Village de l'Innovation" loading="lazy"><figcaption>Le site du Village de l'Innovation, novembre 2026</figcaption></figure>
+    <figure class="g reveal" data-cat="tech"><img src="img/hackathon-ia-2025.webp" alt="Remise du 1er prix du Hackathon IA 2025" loading="lazy"><figcaption>Hackathon IA 2025 : 1<sup>er</sup> prix pour UDI-Africa. Photo Bénin Numérique.</figcaption></figure>
+    <figure class="g reveal" data-cat="tech"><img src="img/dsi-awards-2025.webp" alt="Remise du trophée des DSI Awards 2025" loading="lazy" style="object-position:50% 20%"><figcaption>DSI Awards 2025, 2<sup>e</sup> prix. Photo Perfect Pictures.</figcaption></figure>
+    <figure class="g reveal" data-cat="tech"><img src="img/ubdays-equipe.webp" alt="L'équipe UDI Africa aux UBDays 2025" loading="lazy"><figcaption>UBDays 2025, Unity of Digital Innovation, IFRI-UAC. Photo Perfect Pictures.</figcaption></figure>
+    <figure class="g reveal" data-cat="tech"><img src="img/ubdays-affiche.webp" alt="Affiche des UBDays 2025" loading="lazy" style="object-fit:contain;background:#efe9df"><figcaption>UBDays, 3 mai 2025 : « L'innovation par et pour les étudiants »</figcaption></figure>
+  </div>
 </section>
 
-<section id="presse" class="sec">
-  <h2><span class="num">06</span> Presse et mentions</h2>
-  <ul class="press">
-    <li><span>15 déc. 2026</span><a href="https://lesnouvellesdeluemoa.com/2026/12/15/conference-professionnelle-annuelle-2026-a-cotonou-axelle-akpo-epouse-touade-mobilise-les-professionnels-autour-de-la-performance-et-des-nouveaux-defis-du-monde-du-travail/" target="_blank" rel="noopener">Les Nouvelles de l'UEMOA</a><em>Conférence professionnelle annuelle 2026 à Cotonou</em></li>
-    <li><span>28 sept. 2026</span><a href="https://matinlibre.com/2026/09/28/journee-mondiale-du-tourisme-2026-aitec-world-outille-les-acteurs-du-tourisme-du-benin-a-lutilisation-de-lia/" target="_blank" rel="noopener">Matin Libre</a><em>AITEC World outille les acteurs du tourisme à l'IA</em></li>
-    <li><span>Sept. 2026</span><a href="https://africa3i.bj/tourisme-aitec-world-mise-sur-lia-pour-renforcer-la-competitivite-des-acteurs/" target="_blank" rel="noopener">Africa3i</a><em>Tourisme : AITEC World mise sur l'IA</em></li>
-    <li><span>2026</span><a href="https://meb.adpme.bj/fr/coaching/coachs/lucien-tito" target="_blank" rel="noopener">ADPME</a><em>Fiche de coach, Mois de l'Entrepreneuriat au Bénin</em></li>
-    <li><span>Oct. 2025</span><a href="https://fr.scribd.com/document/945984193/Journal-la-Gazette-de-Informatique-version-corrigee-Directeur-pdf" target="_blank" rel="noopener">La Gazette de l'Informatique (IFRI)</a><em>Deux premiers prix : Hackathon IA 2025 et Code Rouge Celtiis</em></li>
-    <li><span>1<sup>er</sup> oct. 2025</span><a href="https://www.banouto.bj/sciences-tech/article/20251001-hackathon-ia-2025-au-benin-udi-africa-triomphe-avec-une-plateforme-d-automatisation-du-foncier" target="_blank" rel="noopener">Banouto</a><em>Hackathon IA 2025 : UDI-Africa triomphe</em></li>
-    <li><span>19 mai 2025</span><a href="https://lanation.bj/societe/journee-mondiale-des-telecoms-celtiis-propulse-legalite-des-genres-par-linnovation-concrete/" target="_blank" rel="noopener">La Nation</a><em>Celtiis revient sur le hackathon « Code Rouge »</em></li>
-  </ul>
+<!-- ============ AMA ============ -->
+<section id="ama" class="sec accent">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="num">04</span>
+      <h2>Académie des Mathématiques Appliquées</h2>
+    </header>
+    <div class="split">
+      <div class="reveal">
+        <p class="lead">Cofondée en juillet 2025 avec Charbel ASSOGBA, l'AMA forme en ligne des profils data et IA, des mathématiques à la mise en production.</p>
+        <ul class="plain">
+          <li><b>PIIA</b>, Programme d'Introduction à l'Intelligence Artificielle. La cohorte 1 s'est achevée par un Demo Day le 14 février 2026, chez Simplon Bénin.</li>
+          <li><b>PSDS</b>, spécialisations de 18 mois en MLOps, Computer Vision et NLP, ouvertes en 2026.</li>
+          <li><b>Sélection 2026-2027</b> : plus de 1 000 candidatures venues de 30 pays.</li>
+        </ul>
+        <p class="links"><a href="https://academiedesmathsappliquees.com/" target="_blank" rel="noopener">academiedesmathsappliquees.com ↗</a></p>
+      </div>
+      <div class="stack reveal" aria-hidden="false">
+        <img class="s1" src="img/ama-demoday-2026.webp" alt="Demo Day de l'AMA" loading="lazy">
+        <img class="s2" src="img/imsp-2.webp" alt="Amphithéâtre lors d'une intervention de l'AMA à l'IMSP" loading="lazy">
+      </div>
+    </div>
+
+    <div class="quotes">
+      <blockquote class="reveal">
+        <p>« Mention spéciale à Vigninnou Lucien TITO, initiateur de l'AMA, pour cette vision forte. »</p>
+        <cite>Bénédite LOVI, membre du jury du Demo Day · <a href="https://lnkd.in/p/eKztkYtE" target="_blank" rel="noopener">source</a></cite>
+      </blockquote>
+      <blockquote class="reveal">
+        <p>« Une initiative d'exception portée par Vigninnou Lucien TITO. »</p>
+        <cite>Ghislain AFFOUDA, partenaire de la clôture du PIIA · <a href="https://lnkd.in/p/etTjzW9h" target="_blank" rel="noopener">source</a></cite>
+      </blockquote>
+    </div>
+  </div>
 </section>
 
+<!-- ============ DISTINCTIONS ============ -->
+<section id="distinctions" class="sec wrap">
+  <header class="sec-head reveal">
+    <span class="num">05</span>
+    <h2>Distinctions</h2>
+  </header>
+  <div class="awards">
+    <article class="award reveal">
+      <div class="medal">1<sup>er</sup></div>
+      <div>
+        <p class="meta">26 sept. 2025 · ASIN, avec LuxDev et l'ANDF</p>
+        <h3>Hackathon IA 2025 « Le foncier intelligent »</h3>
+        <p>Équipe UDI-Africa, plateforme d'automatisation du foncier.</p>
+        <p class="links"><a href="https://www.banouto.bj/sciences-tech/article/20251001-hackathon-ia-2025-au-benin-udi-africa-triomphe-avec-une-plateforme-d-automatisation-du-foncier" target="_blank" rel="noopener">Banouto ↗</a> <a href="https://asin.bj/article/52/hackathon-2025-liste-equipes-selectionnees/" target="_blank" rel="noopener">ASIN ↗</a> <a href="https://www.flickr.com/photos/numeriquebenin/albums/72177720329350686" target="_blank" rel="noopener">Photos ↗</a></p>
+      </div>
+    </article>
+    <article class="award reveal">
+      <div class="medal silver">2<sup>e</sup></div>
+      <div>
+        <p class="meta">29 sept. 2025 · Club DSI Bénin</p>
+        <h3>DSI Awards 2025, catégorie Éducation numérique</h3>
+        <p>Projet Orienty, le plus jeune distingué de l'édition.</p>
+        <p class="links"><a href="https://lnkd.in/p/eQNU5SvR" target="_blank" rel="noopener">Club DSI Bénin ↗</a> <a href="https://lnkd.in/p/eyyPKKSc" target="_blank" rel="noopener">Publication ↗</a></p>
+      </div>
+    </article>
+    <article class="award reveal">
+      <div class="medal">1<sup>er</sup></div>
+      <div>
+        <p class="meta">Déc. 2024 · Celtiis Bénin</p>
+        <h3>Hackathon « Code Rouge : Opération Génie Créatif »</h3>
+        <p>Projet Woflix, devenu FaYoo, parmi plus de 500 candidats.</p>
+        <p class="links"><a href="https://fr.scribd.com/document/945984193/Journal-la-Gazette-de-Informatique-version-corrigee-Directeur-pdf" target="_blank" rel="noopener">Gazette IFRI ↗</a> <a href="https://lanation.bj/societe/journee-mondiale-des-telecoms-celtiis-propulse-legalite-des-genres-par-linnovation-concrete/" target="_blank" rel="noopener">La Nation ↗</a></p>
+      </div>
+    </article>
+  </div>
+
+  <div class="dsi-strip gallery-like">
+    <figure class="g reveal" data-cat="dsi"><img src="img/dsi-scene.webp" alt="Lucien TITO sur scène aux DSI Awards Bénin 2025" loading="lazy" style="object-position:40% 30%"><figcaption>DSI Awards Bénin 2025, sur scène. Photo Perfect Pictures.</figcaption></figure>
+    <figure class="g reveal" data-cat="dsi"><img src="img/dsi-rire.webp" alt="Lucien TITO avec son trophée de 2e prix aux DSI Awards 2025" loading="lazy" style="object-position:70% 25%"><figcaption>2<sup>e</sup> prix, catégorie Éducation et numérique. Photo Perfect Pictures.</figcaption></figure>
+    <figure class="g reveal" data-cat="dsi"><img src="img/dsi-trophee.webp" alt="Lauréats des DSI Awards 2025 avec leurs trophées" loading="lazy" style="object-position:50% 25%"><figcaption>Avec les lauréats de l'édition 2025. Photo Perfect Pictures.</figcaption></figure>
+  </div>
+
+  <div class="two-col" style="margin-top:90px">
+    <div class="reveal">
+      <h3 class="sub">Formation</h3>
+      <ul class="plain">
+        <li><b>Licence (BSc) en Intelligence Artificielle</b>, 2022-2025<br>Institut de Formation et de Recherche en Informatique (IFRI), Université d'Abomey-Calavi</li>
+        <li><b>Certificats en data science et en IA</b><br>Dont WorldQuant University</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h3 class="sub">Presse et mentions</h3>
+      <ul class="press">
+        <li><span>15 déc. 2026</span><a href="https://lesnouvellesdeluemoa.com/2026/12/15/conference-professionnelle-annuelle-2026-a-cotonou-axelle-akpo-epouse-touade-mobilise-les-professionnels-autour-de-la-performance-et-des-nouveaux-defis-du-monde-du-travail/" target="_blank" rel="noopener">Les Nouvelles de l'UEMOA</a></li>
+        <li><span>28 sept. 2026</span><a href="https://matinlibre.com/2026/09/28/journee-mondiale-du-tourisme-2026-aitec-world-outille-les-acteurs-du-tourisme-du-benin-a-lutilisation-de-lia/" target="_blank" rel="noopener">Matin Libre</a></li>
+        <li><span>Sept. 2026</span><a href="https://africa3i.bj/tourisme-aitec-world-mise-sur-lia-pour-renforcer-la-competitivite-des-acteurs/" target="_blank" rel="noopener">Africa3i</a></li>
+        <li><span>2026</span><a href="https://meb.adpme.bj/fr/coaching/coachs/lucien-tito" target="_blank" rel="noopener">ADPME, fiche de coach</a></li>
+        <li><span>Oct. 2025</span><a href="https://fr.scribd.com/document/945984193/Journal-la-Gazette-de-Informatique-version-corrigee-Directeur-pdf" target="_blank" rel="noopener">La Gazette de l'Informatique (IFRI)</a></li>
+        <li><span>1<sup>er</sup> oct. 2025</span><a href="https://www.banouto.bj/sciences-tech/article/20251001-hackathon-ia-2025-au-benin-udi-africa-triomphe-avec-une-plateforme-d-automatisation-du-foncier" target="_blank" rel="noopener">Banouto</a></li>
+        <li><span>19 mai 2025</span><a href="https://lanation.bj/societe/journee-mondiale-des-telecoms-celtiis-propulse-legalite-des-genres-par-linnovation-concrete/" target="_blank" rel="noopener">La Nation</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
 <section id="contact" class="sec contact">
-  <h2><span class="num">07</span> Contact</h2>
-  <p class="lead">Pour une intervention, une formation, une collaboration de recherche appliquée ou un partenariat avec l'AMA.</p>
-  <p class="contact-links">
-    <a href="mailto:titovlucien@gmail.com">titovlucien@gmail.com</a>
-    <a href="https://www.linkedin.com/in/lucientito/" target="_blank" rel="noopener">linkedin.com/in/lucientito</a>
-    <a href="https://github.com/mrcryptsie" target="_blank" rel="noopener">github.com/mrcryptsie</a>
-  </p>
+  <div class="wrap">
+    <span class="num reveal">06</span>
+    <h2 class="big reveal">Une intervention, une formation,<br><em>un projet IA ?</em></h2>
+    <p class="lead reveal">Pour une masterclass, une formation en entreprise, une collaboration de recherche appliquée ou un partenariat avec l'AMA.</p>
+    <div class="contact-links reveal">
+      <a href="mailto:titovlucien@gmail.com" class="btn light">titovlucien@gmail.com <span>→</span></a>
+      <a href="https://www.linkedin.com/in/lucientito/" target="_blank" rel="noopener">linkedin.com/in/lucientito</a>
+      <a href="https://github.com/mrcryptsie" target="_blank" rel="noopener">github.com/mrcryptsie</a>
+    </div>
+  </div>
 </section>
 
 </main>
 
-<footer class="wrap foot">
-  <p>© 2026 Lucien TITO · Mis à jour en décembre 2026</p>
+<footer class="foot">
+  <div class="wrap row"><p>© 2026 Lucien TITO</p><p>Mis à jour en décembre 2026</p></div>
 </footer>
 
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie" hidden>
+  <button class="lb-close" aria-label="Fermer">×</button>
+  <button class="lb-prev" aria-label="Photo précédente">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-next" aria-label="Photo suivante">›</button>
+</div>
+
+<script src="main.js" defer></script>
 </body>
 </html>
