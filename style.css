@@ -443,3 +443,6 @@ h1 em{margin-left:-.08em}
 .tool em{font:500 14.5px var(--sans);font-style:normal;color:#222;white-space:nowrap}
 .tool:hover{color:var(--c);border-color:currentColor;transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
 @media (max-width:720px){.tool{padding:10px 14px}.tool svg{width:24px;height:24px}}
+.dsi-strip{grid-template-columns:repeat(4,1fr)}
+.dsi-strip .g{height:320px}
+@media (max-width:980px){.dsi-strip{grid-template-columns:1fr 1fr}.dsi-strip .g:first-child{grid-column:auto}}
